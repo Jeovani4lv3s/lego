@@ -27,3 +27,27 @@ Thumbs.db
 
 # Firebase (Opcional: se quiser esconder sua chave, mas geralmente o google-services.json é mantido)
 # app/google-services.json
+
+# Android/Gradle
+.gradle/
+build/
+app/build/
+*/build/
+
+# Android Studio
+.idea/
+*.iml
+local.properties
+
+# Kotlin
+.kotlin/
+
+# Firebase - não subir chave/configuração
+app/google-services.json
+
+# APKs
+*.apk
+*.aab
+
+# Logs
+*.log

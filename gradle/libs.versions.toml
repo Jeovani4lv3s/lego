@@ -35,6 +35,13 @@ kotlinxSerialization   = "1.7.3"
 # Navegação
 navigationCompose      = "2.8.2"
 
+# Biometria
+biometric              = "1.2.0-alpha05"
+
+# Retrofit
+retrofit               = "2.9.0"
+okhttp                 = "4.12.0"
+
 # Firebase
 firebaseBom            = "33.5.1"
 
@@ -94,6 +101,15 @@ kotlinx-serialization  = { group = "org.jetbrains.kotlinx", name = "kotlinx-seri
 
 # ── Navegação ────────────────────────────────────────────────────────────────
 navigation-compose     = { group = "androidx.navigation", name = "navigation-compose", version.ref = "navigationCompose" }
+
+# ── Biometria ────────────────────────────────────────────────────────────────
+biometric              = { group = "androidx.biometric", name = "biometric", version.ref = "biometric" }
+
+# ── Network (Retrofit/OkHttp) ────────────────────────────────────────────────
+retrofit               = { group = "com.squareup.retrofit2", name = "retrofit", version.ref = "retrofit" }
+retrofit-gson          = { group = "com.squareup.retrofit2", name = "converter-gson", version.ref = "retrofit" }
+okhttp                 = { group = "com.squareup.okhttp3", name = "okhttp", version.ref = "okhttp" }
+okhttp-logging         = { group = "com.squareup.okhttp3", name = "logging-interceptor", version.ref = "okhttp" }
 
 # ── Firebase BOM + SDKs ──────────────────────────────────────────────────────
 firebase-bom           = { group = "com.google.firebase", name = "firebase-bom",            version.ref = "firebaseBom" }
