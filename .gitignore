@@ -51,3 +51,6 @@ app/google-services.json
 
 # Logs
 *.log
+app/build/
+build/
+*.apk
